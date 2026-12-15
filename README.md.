@@ -1,0 +1,29 @@
+# Zomato Food Delivery Analytics Dashboard
+
+## Project Overview
+This project analyzes food delivery data using Power BI to understand orders, restaurant performance, customer behaviour, sales and geographical distribution.
+
+## Dashboard Pages
+1. Overview
+2. Restaurant Analysis
+3. Customer Analysis
+4. Sales Analysis
+5. Location Analysis
+
+## Tools Used
+- Microsoft Power BI
+- Excel
+- DAX
+
+## Key Features
+- Interactive dashboards
+- KPI cards and charts
+- City and cuisine filters
+- Restaurant and customer analysis
+- Sales and location insights
+
+## Dataset
+Sample food delivery practice dataset used for dashboard development.
+
+## Project Objective
+To transform food delivery data into meaningful insights through interactive visualizations.
