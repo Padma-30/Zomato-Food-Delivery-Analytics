@@ -1,2 +1,9 @@
-# Zomato-Food-Delivery-Analytics
-An interactive Power BI dashboard analyzing Zomato food delivery orders, restaurants, customers, sales and locations.
+## Dashboard Preview
+
+### 1. Overview
+### 2. Restaurant Analysis
+### 3. Customer Analysis
+### 4. Sales Analysis
+### 5. Location Analysis
+
+Each page provides interactive visualizations to explore food delivery performance and business insights.
